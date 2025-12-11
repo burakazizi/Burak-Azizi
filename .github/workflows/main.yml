@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEXUSXHUB</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background: #000;
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    header {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px;
+      background: rgba(0,0,0,0.6);
+      box-shadow: 0 0 20px #0ff;
+    }
+
+    .main-account, .personal-account {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .personal-account img {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      object-fit: cover;
+      box-shadow: 0 0 15px #0ff;
+    }
+
+    .logo-section {
+      margin-top: 40px;
+      text-align: center;
+    }
+
+    .logo-img {
+      width: 260px;
+      height: 260px;
+      background-image: url("https://i.ibb.co/MxHKnwzX/nexusxhub-logo.jpg");
+      background-size: cover;
+      background-position: center;
+      border-radius: 20px;
+      box-shadow: 0 0 25px #0ff, 0 0 40px red;
+      margin: 0 auto 20px;
+    }
+
+    h1 {
+      font-size: 3rem;
+      text-shadow: 0 0 15px #0ff;
+    }
+
+    .links {
+      margin-top: 30px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .links a {
+      width: 250px;
+      padding: 12px;
+      text-align: center;
+      font-size: 1.3rem;
+      color: #fff;
+      text-decoration: none;
+      border: 2px solid #0ff;
+      border-radius: 12px;
+      text-shadow: 0 0 10px #0ff;
+      transition: 0.3s;
+    }
+
+    .links a:hover {
+      box-shadow: 0 0 20px red, 0 0 30px #0ff;
+      transform: scale(1.05);
+    }
+  
+    /* Neon Button Glow */
+    .links a {
+      position: relative;
+      overflow: hidden;
+    }
+    .links a::before {
+      content: "";
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle, rgba(0,255,255,0.4), transparent 60%);
+      animation: buttonGlow 3s infinite linear;
+    }
+    @keyframes buttonGlow {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    /* Logo Glow Animation */
+    .logo-img {
+      animation: logoPulse 3s infinite alternate;
+    }
+    @keyframes logoPulse {
+      0% { box-shadow: 0 0 25px #0ff, 0 0 40px red; }
+      100% { box-shadow: 0 0 50px #0ff, 0 0 80px red; }
+    }
+
+    /* Menu Hover Neon Flash */
+    header a:hover {
+      text-shadow: 0 0 20px #0ff, 0 0 30px red;
+      transform: scale(1.05);
+    }
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="main-account">
+      <strong>Ana Hesap:</strong>
+      <a href="https://www.instagram.com/burakbossofficial/" style="color:#0ff; text-shadow:0 0 10px #0ff;">BURAKBOSSOFFICIAL</a>
+    </div>
+
+    <div class="personal-account">
+      <img src="https://i.ibb.co/kg8nJssh/personal-logo.jpg" alt="Profil Foto">
+      <a href="https://www.instagram.com/nexusxhub/" style="color:#0ff; text-shadow:0 0 10px #0ff;">Kişisel Instagram</a>
+    </div>
+  </header>
+
+  <div class="logo-section">
+    <div class="logo-img"></div>
+    <h1>NEXUSXHUB</h1>
+  </div>
+
+  <div class="links">
+    <a href="https://www.youtube.com/@nexsuxhub">YouTube</a>
+    <a href="https://www.tiktok.com/@nexusxhubb">TikTok</a>
+    <a href="#">Instagram</a>
+    <a href="https://www.youtube.com/@burakbossofficiall">Kişisel YouTube</a>
+  </div>
+  <!-- Neon Video Background -->
+  <video autoplay muted loop id="bg-video" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: -1; filter: brightness(0.25) saturate(1.4);">
+    <source src="https://cdn.coverr.co/videos/coverr-the-red-and-blue-glow-9058/1080p.mp4" type="video/mp4">
+  </video>
+
+  <!-- Neon Glow Animation -->
+  <style>
+    h1 {
+      animation: glowPulse 2.5s infinite alternate;
+    }
+    @keyframes glowPulse {
+      0% { text-shadow: 0 0 15px #0ff, 0 0 20px red; }
+      100% { text-shadow: 0 0 30px #0ff, 0 0 45px red; }
+    }
+  </style>
+  <!-- Neon Intro -->
+  <div id="intro" style="position: fixed; top:0; left:0; width:100%; height:100%; background:black; display:flex; justify-content:center; align-items:center; z-index:9999; animation: introFade 3s forwards;">
+    <h1 style="font-size:4rem; text-shadow:0 0 25px #0ff, 0 0 45px red;">NEXUSXHUB</h1>
+  </div>
+
+  <style>
+    @keyframes introFade {
+      0% { opacity:1; }
+      80% { opacity:1; }
+      100% { opacity:0; visibility:hidden; }
+    }
+  </style>
+</body>
+</html>
